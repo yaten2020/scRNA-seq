@@ -1,10 +1,9 @@
 # 🧬 Single-Cell RNA-seq Analysis of Brain Dataset  
 *A step-by-step workflow demonstrating QC, normalization, dimensionality reduction, clustering, and differential expression using Python.*
 
-This repository contains a complete single-cell RNA-seq (scRNA-seq) analysis walkthrough developed as part of my learning in single-cell analysis. Using publicly available **brain counts** and **metadata**, I reproduced a full analysis pipeline using **Scanpy**, including preprocessing, normalization, t-SNE/UMAP visualization, clustering, and differential expression.
+This repository contains a complete single-cell RNA-seq (scRNA-seq) analysis walkthrough. Using publicly available **brain counts** and **metadata**, I reproduced a full analysis pipeline using **Scanpy**, including preprocessing, normalization, t-SNE/UMAP visualization, clustering, and differential expression.
 
 All notebooks include **saved outputs**, so they can be viewed directly on GitHub without execution.
-
 
 
 ## 📂 Repository Structure
@@ -73,7 +72,7 @@ All notebooks include **saved outputs**, so they can be viewed directly on GitHu
 
 ---
 
-## 📘 What I Learned
+## 📘 Major topics covered
 
 Through this analysis workflow, I gained hands-on experience with:
 
